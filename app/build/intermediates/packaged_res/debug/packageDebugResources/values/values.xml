@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_completed">#E0F2F1</color>
+    <color name="background_general">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_low">#4CAF50</color>
+    <color name="priority_medium">#FFA500</color>
+    <color name="purple_dark">#3700B3</color>
+    <color name="purple_primary">#6200EE</color>
+    <color name="teal_accent">#03DAC5</color>
+    <color name="text_grey">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_assignment">ADD ASSIGNMENT</string>
+    <string name="app_name">Assignment Tracker</string>
+    <string name="gcm_defaultSenderId" translatable="false">125417930879</string>
+    <string name="google_api_key" translatable="false">AIzaSyDevEav6yIYLoEqa6YW7aGh1HNBZaPuIoc</string>
+    <string name="google_app_id" translatable="false">1:125417930879:android:7dd90d1ed72d26641d7f4a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDevEav6yIYLoEqa6YW7aGh1HNBZaPuIoc</string>
+    <string name="google_storage_bucket" translatable="false">assignment-tracker-cd633.firebasestorage.app</string>
+    <string name="panic_mode">PANIC MODE — CHECK URGENT DEADLINES</string>
+    <string name="project_id" translatable="false">assignment-tracker-cd633</string>
+    <style name="Theme.AssignmentTracker" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/teal_accent</item>
+        <item name="colorSecondaryVariant">@color/teal_accent</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <item name="android:windowBackground">@color/background_general</item>
+    </style>
+</resources>

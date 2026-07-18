@@ -1,0 +1,9 @@
+<!--
+    Application strings.
+    Contains user-facing text used throughout the app for localization.
+-->
+<resources>
+    <string name="app_name">Assignment Tracker</string>
+    <string name="add_assignment">ADD ASSIGNMENT</string>
+    <string name="panic_mode">PANIC MODE — CHECK URGENT DEADLINES</string>
+</resources>

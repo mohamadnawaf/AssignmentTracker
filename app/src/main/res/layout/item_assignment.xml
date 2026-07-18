@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    RecyclerView item layout for an active assignment.
+    Displays subject, assignment name, lecturer, due date, and time remaining.
+    Includes a vertical color bar indicating priority level.
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/priorityBar"
+            android:layout_width="8dp"
+            android:layout_height="0dp"
+            android:background="@color/priority_high"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSubject"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/priorityBar"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Software Engineering" />
+
+        <TextView
+            android:id="@+id/tvAssignmentName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="@id/tvSubject"
+            app:layout_constraintStart_toStartOf="@id/tvSubject"
+            app:layout_constraintTop_toBottomOf="@id/tvSubject"
+            tools:text="Assignment 2 - Field Visit Report" />
+
+        <TextView
+            android:id="@+id/tvLecturer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_grey"
+            app:layout_constraintEnd_toEndOf="@id/tvSubject"
+            app:layout_constraintStart_toStartOf="@id/tvSubject"
+            app:layout_constraintTop_toBottomOf="@id/tvAssignmentName"
+            tools:text="Mr. Chathurika" />
+
+        <TextView
+            android:id="@+id/tvDueDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layout_constraintEnd_toEndOf="@id/tvSubject"
+            app:layout_constraintStart_toStartOf="@id/tvSubject"
+            app:layout_constraintTop_toBottomOf="@id/tvLecturer"
+            tools:text="Due: 15 Oct 2023" />
+
+        <TextView
+            android:id="@+id/tvTimeRemaining"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/tvSubject"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDate"
+            tools:text="3 Days left" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMarkDone"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="8dp"
+            android:text="Mark as Done"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvDueDate" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_item_completed.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/item_completed.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_activity_completed.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/activity_completed.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_activity_panic_mode.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/activity_panic_mode.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_item_assignment.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/item_assignment.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_activity_main.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/drawable_circle_red.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/drawable/circle_red.xml"
+    },
+    {
+        "merged": "com.example.assignmenttracker.app-merged_res-42:/layout_activity_add_assignment.xml.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/layout/activity_add_assignment.xml"
+    }
+]

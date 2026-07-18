@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Application color palette.
+    Includes primary brand colors and semantic colors for task priorities
+    (High: Red, Medium: Orange, Low: Green).
+-->
+<resources>
+    <color name="purple_primary">#6200EE</color>
+    <color name="purple_dark">#3700B3</color>
+    <color name="teal_accent">#03DAC5</color>
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_medium">#FFA500</color>
+    <color name="priority_low">#4CAF50</color>
+    <color name="background_general">#F5F5F5</color>
+    <color name="background_completed">#E0F2F1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_grey">#757575</color>
+</resources>
