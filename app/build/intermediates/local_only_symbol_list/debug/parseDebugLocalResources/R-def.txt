@@ -12,6 +12,7 @@ color teal_accent
 color text_grey
 color white
 drawable circle_red
+drawable icon
 id btnAuto
 id btnHigh
 id btnLow

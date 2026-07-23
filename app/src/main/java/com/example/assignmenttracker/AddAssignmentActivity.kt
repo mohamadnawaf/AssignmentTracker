@@ -82,14 +82,23 @@ class AddAssignmentActivity : AppCompatActivity() {
      */
     private fun showDatePicker() {
         val calendar = Calendar.getInstance()
-        val dialog = DatePickerDialog(this, { _, year, month, dayOfMonth ->
-            val selected = Calendar.getInstance()
-            selected.set(year, month, dayOfMonth, 23, 59, 59)
-            selectedDeadlineMillis = selected.timeInMillis
-            val sdf = SimpleDateFormat("dd MMM yyyy", Locale.getDefault())
-            binding.tvSelectedDate.text = sdf.format(selected.time)
+        val dateDialog = DatePickerDialog(this, { _, year, month, dayOfMonth ->
+            // After date is picked, show time picker
+            val timeDialog = android.app.TimePickerDialog(this, { _, hourOfDay, minute ->
+                val selected = Calendar.getInstance()
+                selected.set(year, month, dayOfMonth, hourOfDay, minute, 0)
+                selectedDeadlineMillis = selected.timeInMillis
+                
+                // Update UI text to show Date and Time
+                val sdf = SimpleDateFormat("dd MMM yyyy, hh:mm a", Locale.getDefault())
+                binding.tvSelectedDate.text = sdf.format(selected.time)
+                
+            }, calendar.get(Calendar.HOUR_OF_DAY), calendar.get(Calendar.MINUTE), false)
+            
+            timeDialog.show()
+            
         }, calendar.get(Calendar.YEAR), calendar.get(Calendar.MONTH), calendar.get(Calendar.DAY_OF_MONTH))
-        dialog.show()
+        dateDialog.show()
     }
 
     /**

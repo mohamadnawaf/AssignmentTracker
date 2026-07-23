@@ -65,15 +65,15 @@ class PanicModeActivity : AppCompatActivity() {
         val maxTime = currentTime + 86400000 // 24 hours
 
         db.collection("assignments")
-            .whereEqualTo("isCompleted", 0)
-            .whereLessThanOrEqualTo("deadlineMillis", maxTime)
             .get()
             .addOnSuccessListener { snapshot ->
                 val urgent = mutableListOf<Assignment>()
                 for (doc in snapshot) {
                     val assignment = doc.toObject(Assignment::class.java)
                     assignment.id = doc.id
-                    urgent.add(assignment)
+                    if (assignment.isCompleted == 0 && assignment.deadlineMillis <= maxTime) {
+                        urgent.add(assignment)
+                    }
                 }
 
                 if (urgent.isNotEmpty()) {

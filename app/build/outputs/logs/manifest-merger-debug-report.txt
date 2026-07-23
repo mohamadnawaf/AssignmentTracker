@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-45:12
-INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-45:12
-INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-45:12
-INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-45:12
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-47:12
+INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-47:12
+INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-47:12
+INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:7:1-47:12
 MERGED from [androidx.databinding:viewbinding:9.2.1] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\68aab691830d3cde91e9a36b07eef643\transformed\jetified-viewbinding-9.2.1\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\68ec2289e2d385897c42bb6bb0690b89\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\fbba7193b8737b8f7ba2f5ba4744b9a8\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -119,8 +119,8 @@ ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:14:5-81
 	android:name
 		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:14:22-78
 application
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:16:5-43:19
-INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:16:5-43:19
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:16:5-45:19
+INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:16:5-45:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\68ec2289e2d385897c42bb6bb0690b89\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\68ec2289e2d385897c42bb6bb0690b89\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\fbba7193b8737b8f7ba2f5ba4744b9a8\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -180,61 +180,65 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Laptop Outlet\.gra
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\Laptop Outlet\.gradle\caches\9.4.1\transforms\74d3b485b7d9011c19f4c217a8a0428b\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:19:9-35
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:21:9-35
 	android:label
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:18:9-41
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:20:9-41
+	android:roundIcon
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:19:9-43
 	tools:targetApi
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:21:9-29
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:23:9-29
+	android:icon
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:18:9-38
 	android:allowBackup
 		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:17:9-35
 	android:theme
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:20:9-55
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:22:9-55
 activity#com.example.assignmenttracker.MainActivity
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:23:9-30:20
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:25:9-32:20
 	android:exported
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:25:13-36
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:27:13-36
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:24:13-41
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:26:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:26:13-29:29
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:28:13-31:29
 action#android.intent.action.MAIN
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:27:17-69
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:29:17-69
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:27:25-66
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:29:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:28:17-77
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:30:17-77
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:28:27-74
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:30:27-74
 activity#com.example.assignmenttracker.AddAssignmentActivity
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:32:9-59
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:34:9-59
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:32:19-56
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:34:19-56
 activity#com.example.assignmenttracker.PanicModeActivity
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:33:9-55
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:35:9-55
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:33:19-52
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:35:19-52
 activity#com.example.assignmenttracker.CompletedActivity
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:34:9-55
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:36:9-55
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:34:19-52
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:36:19-52
 receiver#com.example.assignmenttracker.ReminderReceiver
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:36:9-79
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:38:9-79
 	android:exported
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:36:52-76
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:38:52-76
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:36:19-51
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:38:19-51
 receiver#com.example.assignmenttracker.BootReceiver
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:37:9-41:20
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:39:9-43:20
 	android:exported
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:37:48-71
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:39:48-71
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:37:19-47
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:39:19-47
 intent-filter#action:name:android.intent.action.BOOT_COMPLETED
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:38:13-40:29
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:40:13-42:29
 action#android.intent.action.BOOT_COMPLETED
-ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:39:17-79
+ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:41:17-79
 	android:name
-		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:39:25-76
+		ADDED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml:41:25-76
 uses-sdk
 INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\AssignmentTracker\app\src\main\AndroidManifest.xml

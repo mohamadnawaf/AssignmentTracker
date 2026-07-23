@@ -12,6 +12,10 @@
         "source": "com.example.assignmenttracker.app-main-44:/layout/item_completed.xml"
     },
     {
+        "merged": "com.example.assignmenttracker.app-debug-42:/drawable_icon.jpg.flat",
+        "source": "com.example.assignmenttracker.app-main-44:/drawable/icon.jpg"
+    },
+    {
         "merged": "com.example.assignmenttracker.app-debug-42:/drawable_circle_red.xml.flat",
         "source": "com.example.assignmenttracker.app-main-44:/drawable/circle_red.xml"
     },

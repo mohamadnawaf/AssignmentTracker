@@ -24,6 +24,16 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="😱"
+        android:textSize="80sp"
+        app:layout_constraintBottom_toBottomOf="@id/pulsingCircle"
+        app:layout_constraintEnd_toEndOf="@id/pulsingCircle"
+        app:layout_constraintStart_toStartOf="@id/pulsingCircle"
+        app:layout_constraintTop_toTopOf="@id/pulsingCircle" />
+
+    <TextView
         android:id="@+id/tvPanicTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
